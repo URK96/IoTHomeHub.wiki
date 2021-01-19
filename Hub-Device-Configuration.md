@@ -41,3 +41,11 @@ dotnet publish -c Release -r linux-x86 -p:PublishSingleFile=true
 
 해당 명령어로 생성된 배포 파일은 ./bin/Release/netcoreapp3.1/publish/{플랫폼 인수} 경로에 생성됩니다.   
 위 옵션 항목은 일부에 해당하므로 더 많은 정보를 확인하려면 [여기](https://docs.microsoft.com/ko-kr/dotnet/core/rid-catalog)를 참조하세요.
+
+### 2. Working with Server
+본 Project의 Hub Server와 연동되어 동작하는 것을 기본으로 하기 때문에 Server Program과 같이 실행되는 것을 권장합니다.   
+Server Configuration에 관해서는 [여기](https://github.com/URK96/IoTHomeHub/wiki/Server-Configuration)를 참조하세요.
+
+### 2.1 Publish with Server
+본 Project의 초기 계획에는 Server와 Device Program이 서로 IPC 통신을 통해 정보를 교환하는 것을 목표로 하였으나 Demo에서 해당 부분에 문제가 생겨 Command File 방법으로 대체되었습니다. 따라서 현재 Project Code에는 Command File로 정보를 주고 받는 것으로 적용되어 있습니다.   
+이 때문에 Server와 Device Program이 동일 경로에 같이 존재해야 합니다. 1번 과정을 통해 생성된 배포 파일들을 Server Program이 위치한 경로로 복사하여 실행하시면 됩니다.
