@@ -3,5 +3,6 @@
   * [Pre-Configuration](https://github.com/URK96/IoTHomeHub/wiki/Pre-Configuration)
   * [Hub Device Configuration](https://github.com/URK96/IoTHomeHub/wiki/Hub-Device-Configuration)
   * [Server Configuration](https://github.com/URK96/IoTHomeHub/wiki/Server-Configuration)
+  * [Mobile Configuration](https://github.com/URK96/IoTHomeHub/wiki/Mobile-Configuration)
 * Reference
   * [Single File Build & Publish](https://github.com/URK96/IoTHomeHub/wiki/Single-File-Build-&-Publish)
