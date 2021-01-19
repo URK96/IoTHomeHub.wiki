@@ -19,6 +19,29 @@ dotnet publish -c Release
 해당 명령어 작업이 끝나면 IoTHubServer폴더 내부에 /bin/Release/netcoreapp3.1/publish 폴더가 생성되어 있습니다.
 다른 위치에 폴더를 새로 만든 후 해당 경로의 내용물을 복사하시면 됩니다.
 
+#### 2.1 Publish Single File
+만약 단일 파일로 생성하고 싶다면 아래 명령어를 대신 입력하세요.
+```
+dotnet clean
+dotnet publish -c Release -r linux-x86 -p:PublishSingleFile=true
+```
+해당 빌드 옵션으로 생성된 실행 파일은 -r 인수에 지정된 플랫폼에서만 실행됩니다. -r 인수에 지정할 수 있는 플랫폼은 다음과 같습니다.
+
+* Linux
+  * x86 : linux-x86
+  * x64 : linux-x64
+  * armhf (=arm32) : linux-arm
+  * arm64 : linux-arm64
+
+* Windows
+  * x86 : win-x86
+  * x64 : win-x64
+  * arm32 : win-arm
+  * arm64 : win-arm64
+
+해당 명령어로 생성된 배포 파일은 ./bin/Release/netcoreapp3.1/publish/{플랫폼 인수} 경로에 생성됩니다.   
+위 옵션 항목은 일부에 해당하므로 더 많은 정보를 확인하려면 [여기](https://docs.microsoft.com/ko-kr/dotnet/core/rid-catalog)를 참조하세요.
+
 ### 3. Apache 서버 구성
 Apache 구성 경로인 /etc/apache2로 이동합니다. 해당 경로의 sites-available 폴더로 이동합니다.   
 해당 경로에 iot.homehub.com.conf 파일을 아래 내용을 추가하여 생성합니다. 이 때, 파일 이름은 임의로 작성해도 무방하지만 코드 내용과 일관성을 위해 해당 파일 이름을 사용해 주세요.
