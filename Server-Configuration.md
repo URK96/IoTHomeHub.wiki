@@ -40,7 +40,8 @@ Apache 구성 경로인 /etc/apache2로 이동합니다. 해당 경로의 sites-
     CustomLog /home/urk96/logs/access-iot.homehub.com.log common
 </VirtualHost>
 ```
-작성할 때, ProxyPass와 ProxyPassReverse의 포트 번호는 충돌하지 않는 범위 내에서 임의로 변경이 가능합니다. 단, 두 항목의 포트 번호는 동일해아 합니다.
+작성할 때, ProxyPass와 ProxyPassReverse의 포트 번호는 충돌하지 않는 범위 내에서 임의로 변경이 가능합니다. 단, 두 항목의 포트 번호는 동일해아 합니다.   
+ErrorLog와 CustomLog 항목은 Log 파일 저장 경로를 지정하는 항목으로 원하는 경로로 수정하셔서 적용해야 합니다. 만약 없는 경로이거나 권한이 없는 경로일 경우 정상 작동을 보증하지 않습니다.
 
 ### 4. Apache 모듈 활성화
 Apache 설정 파일 및 Proxy Server 구성을 위해 Apache 모듈을 활성화해야 합니다. 아래 명령을 입력하여 활성화합니다.
