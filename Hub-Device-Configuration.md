@@ -20,27 +20,7 @@ dotnet publish -c Release
 생성된 배포 파일들은 해당 경로 내의 ./bin/Release/netcoreapp3.1/publish 경로에 생성됩니다.
 
 #### 1.1 Publish Single File
-만약 단일 파일로 생성하고 싶다면 아래 명령어를 대신 입력하세요.
-```
-dotnet clean
-dotnet publish -c Release -r linux-x86 -p:PublishSingleFile=true
-```
-해당 빌드 옵션으로 생성된 실행 파일은 -r 인수에 지정된 플랫폼에서만 실행됩니다. -r 인수에 지정할 수 있는 플랫폼은 다음과 같습니다.
-
-* Linux
-  * x86 : linux-x86
-  * x64 : linux-x64
-  * armhf (=arm32) : linux-arm
-  * arm64 : linux-arm64
-
-* Windows
-  * x86 : win-x86
-  * x64 : win-x64
-  * arm32 : win-arm
-  * arm64 : win-arm64
-
-해당 명령어로 생성된 배포 파일은 ./bin/Release/netcoreapp3.1/publish/{플랫폼 인수} 경로에 생성됩니다.   
-위 옵션 항목은 일부에 해당하므로 더 많은 정보를 확인하려면 [여기](https://docs.microsoft.com/ko-kr/dotnet/core/rid-catalog)를 참조하세요.
+만약 단일 파일로 배포를 진행하고 싶다면 [여기](https://github.com/URK96/IoTHomeHub/wiki/Single-File-Build-&-Publish)를 참고하세요.
 
 ### 2. Working with Server
 본 Project의 Hub Server와 연동되어 동작하는 것을 기본으로 하기 때문에 Server Program과 같이 실행되는 것을 권장합니다.   
