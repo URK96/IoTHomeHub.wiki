@@ -95,7 +95,7 @@ sudo systemctl start kestrel-iot.homehub.com.service
 sudo systemctl status kestrel-iot.homehub.com.service
 ```
 
-### Extra. Server Program 업데이트
+### Extra 1. Server Program 업데이트
 본 Project Code에서 Server 부분을 수정하고 이를 업데이트 하는 경우 우선 2번 과정을 진행하셔서 배포 파일들을 생성합니다.   
 배포 파일들을 복사하기 전 Kestrel Server Serivce를 중지해야 됩니다. 이 경우 아래 명령어를 입력하세요.
 ```
