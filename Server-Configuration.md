@@ -1,5 +1,5 @@
 ## Server Configuration
-본 Project의 Server는 ASP.NET Core에 기본적으로 포함된 Kestrel 서버를 이용하지만 보안 구성을 위해 Reverse Proxy 구성을 Code에 적용하였으며 이를 위해 정상적으로 Server를 실행하려면 Apache 같은 중간 Server를 구성해야 합니다.   
+본 Project의 Server는 ASP.NET Core에 기본적으로 포함된 Kestrel 서버를 이용하지만 보안 구성을 위해 Reverse Proxy 구성을 Code에 적용하였으며 이를 위해 정상적으로 Server를 실행하려면 Apache 같은 중계 Server를 구성해야 합니다.   
 Demo의 경우 Ubuntu 또는 Debian 기반의 Linux OS & Apache 서버를 기준으로 구성하였으며 하단 설명 부분도 해당 환경을 기준으로 합니다.   
 그 외 서버나 Reverse Proxy 서버를 구성하지 않는 경우, [링크](https://docs.microsoft.com/ko-kr/aspnet/core/fundamentals/servers/kestrel?view=aspnetcore-5.0)를 참조해주세요.
 
