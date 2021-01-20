@@ -95,6 +95,10 @@ sudo systemctl start kestrel-iot.homehub.com.service
 sudo systemctl status kestrel-iot.homehub.com.service
 ```
 
+### After Work
+외부에서 정상적으로 서버에 접근하기 위해서는 사용하는 공유기에 해당 서버가 작동하는 네트워크 IP Address & Port에 대한 포트포워딩 설정이 필요합니다.   
+포트포워딩 설정에 관해서는 공유기 설명서를 참고 해주세요.
+
 ### Extra 1. Server Program 업데이트
 본 Project Code에서 Server 부분을 수정하고 이를 업데이트 하는 경우 우선 2번 과정을 진행하셔서 배포 파일들을 생성합니다.   
 배포 파일들을 복사하기 전 Kestrel Server Serivce를 중지해야 됩니다. 이 경우 아래 명령어를 입력하세요.
